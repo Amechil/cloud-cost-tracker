@@ -288,8 +288,3 @@ resource "aws_lambda_permission" "apigw_invoke" {
   source_arn    = "${aws_apigatewayv2_api.cost_api.execution_arn}/*/*"
 }
 
-# Output API URL
-output "api_gateway_url" {
-  value = aws_apigatewayv2_stage.default.invoke_url
-}
-
